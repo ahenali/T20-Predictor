@@ -1,4 +1,4 @@
-# t20-predictor
+# T20-predictor
 
 A machine learning model for predicting T20 cricket match outcomes.
 
